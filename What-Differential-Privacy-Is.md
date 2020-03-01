@@ -1,4 +1,4 @@
-# What it is
+# What it is. And CONTRIBUTE
 
 ![Image explaining Differential Privay](https://www.accessnow.org/cms/assets/uploads/2017/10/local-vs-global-cropped.png)
 
