@@ -1,0 +1,11 @@
+* How to use this Algorithm
+
+First, you must have an array with your data.
+
+=var data = [true, false, true, true];=
+
+Next, you must run this through the differential privacy algorithm, flip.
+
+=flip(data);=
+
+And now you're done!:smile: :+1: 
